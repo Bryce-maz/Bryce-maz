@@ -10,7 +10,7 @@ We worked on many different projects during this course, including:
 
 [R for Marine Science](https://github.com/Bryce-maz/R4MarineScience), which explores data analysis and presentation in R
 
-[Marine Genomics}(https://github.com/Bryce-maz/bbd-metagenome), which focuses on a metagenome analysis of black band disease on a species of acropora
+[Marine Genomics](https://github.com/Bryce-maz/bbd-metagenome), which focuses on a metagenome analysis of black band disease on a species of acropora
 
 [Google Earth Engine](https://github.com/Bryce-maz/Google-Earth-Engine), which uses Javascript and mapping to analyze spatial data
 
